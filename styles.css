@@ -91,6 +91,35 @@ body {
 }
 
 /* ============================================
+   Daily Word
+   ============================================ */
+
+.daily-word {
+    margin-top: 40px;
+    margin-bottom: 8px;
+    text-align: center;
+    opacity: 0;
+    animation: warmFadeIn 1.6s ease 3s forwards;
+}
+
+.daily-word-text {
+    font-style: italic;
+    font-size: 0.9em;
+    line-height: 1.7;
+    color: var(--text-muted);
+}
+
+.daily-word-ref {
+    display: block;
+    margin-top: 6px;
+    font-family: var(--font-ui);
+    font-style: normal;
+    font-size: 0.75em;
+    color: var(--text-faint);
+    letter-spacing: 0.02em;
+}
+
+/* ============================================
    Path Cards
    ============================================ */
 
@@ -140,6 +169,11 @@ body {
 .path-card:nth-child(4).visible { animation-delay: 360ms; }
 .path-card:nth-child(5).visible { animation-delay: 480ms; }
 .path-card:nth-child(6).visible { animation-delay: 600ms; }
+.path-card:nth-child(7).visible { animation-delay: 720ms; }
+.path-card:nth-child(8).visible { animation-delay: 840ms; }
+.path-card:nth-child(9).visible { animation-delay: 960ms; }
+.path-card:nth-child(10).visible { animation-delay: 1080ms; }
+.path-card:nth-child(11).visible { animation-delay: 1200ms; }
 
 /* ============================================
    Path Content
