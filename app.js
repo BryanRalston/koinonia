@@ -345,6 +345,33 @@
         });
 
         landing.appendChild(cards);
+
+        // Share prompt
+        var sharePrompt = createElement('div', 'share-prompt');
+        var shareBtn = createElement('button', 'share-link', 'Know someone who needs this?');
+        var shareCopied = createElement('div', 'share-copied', 'Link copied');
+
+        shareBtn.addEventListener('click', function () {
+            if (navigator.share) {
+                navigator.share({
+                    title: 'Koinonia',
+                    text: 'A quiet place to rest.',
+                    url: window.location.href
+                }).catch(function () {});
+            } else {
+                navigator.clipboard.writeText(window.location.href).then(function () {
+                    shareCopied.classList.add('visible');
+                    setTimeout(function () {
+                        shareCopied.classList.remove('visible');
+                    }, 2500);
+                }).catch(function () {});
+            }
+        });
+
+        sharePrompt.appendChild(shareBtn);
+        sharePrompt.appendChild(shareCopied);
+        landing.appendChild(sharePrompt);
+
         content.appendChild(landing);
 
         // Trigger fade-in

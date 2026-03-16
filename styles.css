@@ -520,6 +520,46 @@ body {
     background: rgba(212, 165, 116, 0.25);
 }
 
+/* ============================================
+   Share Prompt
+   ============================================ */
+
+.share-prompt {
+    margin-top: 48px;
+    text-align: center;
+    opacity: 0;
+    animation: warmFadeIn 1s ease 4.5s forwards;
+}
+
+.share-link {
+    font-family: var(--font-ui);
+    font-size: 0.78em;
+    color: var(--text-faint);
+    cursor: pointer;
+    padding: 12px 20px;
+    border: none;
+    background: none;
+    transition: color 800ms ease;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.share-link:hover {
+    color: var(--text-muted);
+}
+
+.share-copied {
+    font-family: var(--font-ui);
+    font-size: 0.72em;
+    color: var(--accent-amber);
+    margin-top: 8px;
+    opacity: 0;
+    transition: opacity 600ms ease;
+}
+
+.share-copied.visible {
+    opacity: 1;
+}
+
 /* Selection */
 ::selection {
     background: rgba(212, 165, 116, 0.2);

@@ -5,8 +5,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
     <meta name="theme-color" content="#1a1612">
     <meta name="color-scheme" content="dark">
-    <meta name="description" content="A quiet place to rest.">
-    <title>Koinonia</title>
+    <meta name="description" content="A quiet, faith-grounded space for people who are alone. For sleepless nights, heavy burdens, grief, and the moments nobody sees.">
+    <meta name="keywords" content="can't sleep alone, feeling lonely, grief support, caregiver exhaustion, faith feels far away, Christian comfort, Bible verses for hard times, prayer for loneliness, scripture for suffering, hope in darkness">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Koinonia — A quiet place to rest">
+    <meta property="og:description" content="For the nights that feel too long. Scripture, stillness, and a space that was expecting you.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://bryanralston.github.io/koinonia/">
+    <meta property="og:image" content="https://bryanralston.github.io/koinonia/og-image.png">
+    <meta property="og:locale" content="en_US">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Koinonia — A quiet place to rest">
+    <meta name="twitter:description" content="For the nights that feel too long. Scripture, stillness, and a space that was expecting you.">
+    <meta name="twitter:image" content="https://bryanralston.github.io/koinonia/og-image.png">
+
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Koinonia — A quiet place to rest</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icon-192.png">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -24,5 +44,10 @@
         </footer>
     </div>
     <script src="app.js"></script>
+    <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js');
+    }
+    </script>
 </body>
 </html>
